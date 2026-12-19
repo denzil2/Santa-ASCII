@@ -68,6 +68,11 @@ python christmas_tree.py --fps 30 --speed 1.0 --seed 7 --duration 0
 
 - Python 3.8 or newer
 - NumPy
+
+## 📄 License
+
+MIT. Feel free to use, modify and share.
+
 ---
 
 🎄 Merry Christmas! If you like it, give the repo a ⭐
